@@ -1,7 +1,7 @@
 {
   "name": "pagerts",
   "description": "A tool for viewing external relations in a webpage",
-  "version": "2.0.5",
+  "version": "2.1.0",
   "type": "module",
   "bin": {
     "pagerts": "bin/main.js"
